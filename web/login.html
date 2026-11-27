@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In — Music Playlist Engine</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="landing-body">
+    <header class="public-nav">
+        <a href="index.html" class="brand-mark">
+            <span class="brand-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
+            </span>
+            <span>Music Playlist Engine</span>
+        </a>
+        <div class="nav-actions">
+            <a href="register.html" class="btn btn-secondary">Create Account</a>
+        </div>
+    </header>
+
+    <main class="auth-wrapper">
+        <section class="auth-card">
+            <h1>Welcome Back</h1>
+            <p class="auth-sub">Sign in to access your library, playlists, and live player.</p>
+            <div id="authAlert" class="alert" role="alert"></div>
+
+            <form id="loginForm" novalidate>
+                <div class="form-group">
+                    <label for="loginUsername">Username or Email</label>
+                    <input id="loginUsername" class="form-control" type="text" placeholder="Enter your username or email" autocomplete="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input id="loginPassword" class="form-control" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+            </form>
+
+            <p class="auth-footer">
+                New to Music Playlist Engine? <a href="register.html">Register here</a>
+            </p>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
